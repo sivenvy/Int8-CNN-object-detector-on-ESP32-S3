@@ -1,0 +1,8 @@
+{
+  "name": "conv_reference",
+  "version": "0.1.0",
+  "description": "Portable int8 conv2d reference + golden tests for ESP32-S3 on-device verification",
+  "build": {
+    "srcDirs": ["."]
+  }
+}

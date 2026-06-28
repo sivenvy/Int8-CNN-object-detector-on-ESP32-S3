@@ -1,0 +1,39 @@
+# ── Application & Domain-Specific Data ──
+# int8 CNN inference on the ESP32-S3.
+host/live_demo.py
+
+# Data-acquisition / automation tooling 
+capture_frames.py
+host/label_frames.py
+host/browse_frames.py
+
+# Assets and trained weights
+smoke.png
+*.pdf
+best.pt
+*.pt
+*.onnx
+# trained weights — public repo regenerates a placeholder via reference/gen_weights.py
+reference/model_weights.h
+# captured frames, labels, dataset, checkpoints
+data/
+
+
+# Local agent / tool config
+.claude/
+
+# ── Build artifacts / caches ─────────────────────────────────────────────────
+.pio/
+firmware/.pio/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ── OS / editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
